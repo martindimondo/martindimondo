@@ -1,0 +1,182 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Martín Dimondo",
+    "label": "Senior Full Stack Engineer | Software Architect",
+    "email": "martin.dimondo@gmail.com",
+    "phone": "+54 9 11 5408-8435",
+    "summary": "Senior full stack engineer and software architect with 20+ years of experience building and shipping production systems for startups, enterprises and governments across Argentina, Europe and the US. Current focus: Python (FastAPI), Node.js (NestJS), React/Next.js and LLM-based products on Google Cloud and AWS.",
+    "location": {
+      "city": "Buenos Aires",
+      "countryCode": "AR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/martin-dimondo-b20a538/"
+      },
+      {
+        "network": "GitHub",
+        "username": "martindimondo",
+        "url": "https://github.com/martindimondo"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Unilingo",
+      "position": "Software Architect (independent consultant)",
+      "url": "https://unilingo.co",
+      "startDate": "2019",
+      "summary": "Video dubbing platform used to localize content for Netflix, MrBeast and WatchMojo.",
+      "highlights": [
+        "Designed the architecture and built the platform end to end.",
+        "Developed ML models to predict the psychoacoustic quality of dubbed audio.",
+        "Python, FastAPI, Pydantic, Node.js, React, Google Cloud, Firebase."
+      ]
+    },
+    {
+      "name": "Burbuxa",
+      "position": "Software Architect (independent consultant)",
+      "url": "https://burbuxa.com",
+      "startDate": "2019",
+      "summary": "AI chatbot platform for WhatsApp, Instagram and Facebook.",
+      "highlights": [
+        "Used by 200+ businesses across Latin America.",
+        "LLM bots with OpenAI and Anthropic models through LangChain.",
+        "Shopify, VTEX and Meta API integrations; Node.js, React, Docker, Google Cloud."
+      ]
+    },
+    {
+      "name": "Brisbane",
+      "position": "Software Architect (independent consultant)",
+      "url": "https://brisbane.com.ar",
+      "startDate": "2019",
+      "summary": "Fintech digital wallet.",
+      "highlights": [
+        "KYC, anti-fraud and terrorist watchlist screening integrations.",
+        "Node.js, NestJS, React, Flutter, PostgreSQL, AWS (ECS, Lambda, S3), GitHub Actions."
+      ]
+    },
+    {
+      "name": "Shell Argentina",
+      "position": "Full Stack Developer (independent consultant)",
+      "startDate": "2019",
+      "summary": "KPI dashboard with geospatial data.",
+      "highlights": [
+        "React, Python, FastAPI, PostgreSQL, PostGIS, Docker."
+      ]
+    },
+    {
+      "name": "Depilife",
+      "position": "Full Stack Developer",
+      "startDate": "2017",
+      "endDate": "2018",
+      "highlights": [
+        "Developed and maintained the company ERP (PHP, React, Electron, Python, MariaDB)."
+      ]
+    },
+    {
+      "name": "Independent Consultant",
+      "position": "Full Stack Developer",
+      "startDate": "2013",
+      "endDate": "2016",
+      "highlights": [
+        "Shell Argentina: ticket management system between service stations and head office (Python, Django, PostGIS).",
+        "Workana: desktop time-tracking app and Android app (JavaScript, Electron, PHP).",
+        "SayHey (Germany): instant messaging mobile app (Lisp/Scheme, Erlang, Java).",
+        "Banco del Bajío (Mexico): load balancer (Java, Google Guice, sockets).",
+        "Augmented reality SaaS (OpenCV, Python, Flask, Java, Objective-C, React)."
+      ]
+    },
+    {
+      "name": "Konica Minolta",
+      "position": "Full Stack Developer",
+      "startDate": "2010",
+      "endDate": "2013",
+      "highlights": [
+        "Desktop and web applications for the printing business.",
+        "Computer vision algorithms in Python (Django, Flask, Qt, PostgreSQL)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad CAECE",
+      "studyType": "Bachelor's degree",
+      "area": "Systems"
+    },
+    {
+      "institution": "Universidad Tecnológica Nacional (UTN)",
+      "area": "Systems Engineering (coursework)"
+    },
+    {
+      "institution": "E.T. N.º 32 \"Gral. José de San Martín\"",
+      "studyType": "Technical high school",
+      "area": "Computer Technician"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend",
+      "keywords": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "Django",
+        "Flask",
+        "Node.js",
+        "NestJS"
+      ]
+    },
+    {
+      "name": "Frontend & mobile",
+      "keywords": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Electron",
+        "Flutter"
+      ]
+    },
+    {
+      "name": "AI / ML",
+      "keywords": [
+        "LangChain",
+        "OpenAI",
+        "Anthropic",
+        "OpenCV",
+        "Machine learning"
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "keywords": [
+        "Google Cloud",
+        "Firebase",
+        "AWS",
+        "Docker",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Databases",
+      "keywords": [
+        "PostgreSQL",
+        "PostGIS",
+        "MariaDB",
+        "MySQL"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Upper-intermediate (B2)"
+    }
+  ]
+}
