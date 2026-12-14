@@ -5,21 +5,15 @@
     "label": "Senior Full Stack Engineer | Software Architect",
     "email": "martin.dimondo@gmail.com",
     "phone": "+54 9 11 5408-8435",
+    "url": "https://raw.githubusercontent.com/martindimondo/martindimondo/refs/heads/master/CV_Martin_Dimondo.pdf",
     "summary": "Senior full stack engineer and software architect with 20+ years of experience building and shipping production systems for startups, enterprises and governments across Argentina, Europe and the US. Current focus: Python (FastAPI), Node.js (NestJS), React/Next.js and LLM-based products on Google Cloud and AWS.",
     "location": {
       "city": "Buenos Aires",
       "countryCode": "AR"
     },
     "profiles": [
-      {
-        "network": "LinkedIn",
-        "url": "https://www.linkedin.com/in/martin-dimondo-b20a538/"
-      },
-      {
-        "network": "GitHub",
-        "username": "martindimondo",
-        "url": "https://github.com/martindimondo"
-      }
+      { "network": "LinkedIn", "url": "https://www.linkedin.com/in/martin-dimondo-b20a538/" },
+      { "network": "GitHub", "username": "martindimondo", "url": "https://github.com/martindimondo" }
     ]
   },
   "work": [
@@ -63,18 +57,14 @@
       "position": "Full Stack Developer (independent consultant)",
       "startDate": "2019",
       "summary": "KPI dashboard with geospatial data.",
-      "highlights": [
-        "React, Python, FastAPI, PostgreSQL, PostGIS, Docker."
-      ]
+      "highlights": ["React, Python, FastAPI, PostgreSQL, PostGIS, Docker."]
     },
     {
       "name": "Depilife",
       "position": "Full Stack Developer",
       "startDate": "2017",
       "endDate": "2018",
-      "highlights": [
-        "Developed and maintained the company ERP (PHP, React, Electron, Python, MariaDB)."
-      ]
+      "highlights": ["Developed and maintained the company ERP (PHP, React, Electron, Python, MariaDB)."]
     },
     {
       "name": "Independent Consultant",
@@ -101,82 +91,19 @@
     }
   ],
   "education": [
-    {
-      "institution": "Universidad CAECE",
-      "studyType": "Bachelor's degree",
-      "area": "Systems"
-    },
-    {
-      "institution": "Universidad Tecnológica Nacional (UTN)",
-      "area": "Systems Engineering (coursework)"
-    },
-    {
-      "institution": "E.T. N.º 32 \"Gral. José de San Martín\"",
-      "studyType": "Technical high school",
-      "area": "Computer Technician"
-    }
+    { "institution": "Universidad CAECE", "studyType": "Bachelor's degree", "area": "Systems" },
+    { "institution": "Universidad Tecnológica Nacional (UTN)", "area": "Systems Engineering (coursework)" },
+    { "institution": "E.T. N.º 32 \"Gral. José de San Martín\"", "studyType": "Technical high school", "area": "Computer Technician" }
   ],
   "skills": [
-    {
-      "name": "Backend",
-      "keywords": [
-        "Python",
-        "FastAPI",
-        "Pydantic",
-        "Django",
-        "Flask",
-        "Node.js",
-        "NestJS"
-      ]
-    },
-    {
-      "name": "Frontend & mobile",
-      "keywords": [
-        "TypeScript",
-        "React",
-        "Next.js",
-        "Electron",
-        "Flutter"
-      ]
-    },
-    {
-      "name": "AI / ML",
-      "keywords": [
-        "LangChain",
-        "OpenAI",
-        "Anthropic",
-        "OpenCV",
-        "Machine learning"
-      ]
-    },
-    {
-      "name": "Cloud & DevOps",
-      "keywords": [
-        "Google Cloud",
-        "Firebase",
-        "AWS",
-        "Docker",
-        "GitHub Actions"
-      ]
-    },
-    {
-      "name": "Databases",
-      "keywords": [
-        "PostgreSQL",
-        "PostGIS",
-        "MariaDB",
-        "MySQL"
-      ]
-    }
+    { "name": "Backend", "keywords": ["Python", "FastAPI", "Pydantic", "Django", "Flask", "Node.js", "NestJS"] },
+    { "name": "Frontend & mobile", "keywords": ["TypeScript", "React", "Next.js", "Electron", "Flutter"] },
+    { "name": "AI / ML", "keywords": ["LangChain", "OpenAI", "Anthropic", "OpenCV", "Machine learning"] },
+    { "name": "Cloud & DevOps", "keywords": ["Google Cloud", "Firebase", "AWS", "Docker", "GitHub Actions"] },
+    { "name": "Databases", "keywords": ["PostgreSQL", "PostGIS", "MariaDB", "MySQL"] }
   ],
   "languages": [
-    {
-      "language": "Spanish",
-      "fluency": "Native"
-    },
-    {
-      "language": "English",
-      "fluency": "Upper-intermediate (B2)"
-    }
+    { "language": "Spanish", "fluency": "Native" },
+    { "language": "English", "fluency": "Upper-intermediate (B2)" }
   ]
 }

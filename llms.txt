@@ -1,36 +1,36 @@
 # Martín Dimondo
- 
+
 > Senior Full Stack Engineer and Software Architect based in Buenos Aires, Argentina. 20+ years building and shipping production systems for startups, enterprises and governments in Argentina, Europe and the US. Current focus: Python (FastAPI), Node.js (NestJS), React/Next.js and LLM-based products on Google Cloud and AWS.
- 
+
 - Location: Buenos Aires, Argentina (UTC-3). Open to remote work.
 - Languages: Spanish (native), English (upper-intermediate, B2)
 - Contact: martin.dimondo@gmail.com
 - LinkedIn: https://www.linkedin.com/in/martin-dimondo-b20a538/
 - GitHub: https://github.com/martindimondo
- 
+
 ## Core skills
- 
+
 - Backend: Python, FastAPI, Pydantic, Django, Flask, Node.js, NestJS, REST APIs
 - Frontend & mobile: TypeScript, React, Next.js, Electron, Flutter
 - AI / ML: LLM products with OpenAI and Anthropic models, LangChain, ML models for audio quality, computer vision (OpenCV)
 - Cloud & DevOps: Google Cloud, Firebase, AWS (ECS, Lambda, S3), Docker, GitHub Actions
 - Databases: PostgreSQL, PostGIS, MariaDB / MySQL
- 
+
 ## Recent work (2019 - present, independent consultant & software architect)
- 
+
 - Unilingo (unilingo.co): designed and built a video dubbing platform used to localize content for Netflix, MrBeast and WatchMojo. ML models to predict psychoacoustic quality of dubbed audio. Python, FastAPI, Node.js, React, Google Cloud.
 - Burbuxa (burbuxa.com): designed and built an AI chatbot platform for WhatsApp, Instagram and Facebook, used by 200+ businesses across Latin America. LangChain, OpenAI and Anthropic models, Shopify, VTEX and Meta APIs, Node.js, React, Google Cloud.
 - Brisbane (brisbane.com.ar): fintech digital wallet with KYC, anti-fraud and watchlist screening integrations. Node.js, NestJS, React, Flutter, PostgreSQL, AWS.
 - Shell Argentina: KPI dashboard with geospatial data. React, Python, FastAPI, PostgreSQL, PostGIS, Docker.
- 
+
 ## Previous experience
- 
+
 - 2017 - 2018 | Full Stack Developer, Depilife: company ERP (PHP, React, Electron, Python, MariaDB).
 - 2013 - 2016 | Independent consultant: Shell Argentina (ticketing system, Django + PostGIS), Workana (desktop time tracker and Android app), SayHey (messaging app, Germany), Banco del Bajío (load balancer, Mexico), augmented reality SaaS, government digital signature and transparency-law systems.
 - 2010 - 2013 | Full Stack Developer, Konica Minolta: desktop and web apps for the printing business, computer vision in Python.
 - 2005 - 2010 | Java developer at TeraCode, Grupo SMS, Thales Group and SCI Marketing.
- 
- 
-- Full CV (PDF):
-- resume.json:
- 
+
+## Optional
+
+- [Full CV (PDF)](https://raw.githubusercontent.com/martindimondo/martindimondo/refs/heads/master/CV_Martin_Dimondo.pdf)
+- [resume.json](https://raw.githubusercontent.com/martindimondo/martindimondo/refs/heads/master/resume.json): structured CV following the JSON Resume schema
